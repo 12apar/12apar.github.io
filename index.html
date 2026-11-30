@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhwait Timalsina | Junior Full Stack Developer</title>
+<meta name="description" content="Portfolio of Adhwait Timalsina, a junior full stack developer from Kathmandu, Nepal working with Python, Django, JavaScript and Flutter.">
+<meta name="theme-color" content="#10141f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adhwait Timalsina | Junior Full Stack Developer">
+<meta property="og:description" content="Python and Django developer from Kathmandu, Nepal. E-commerce, room rental, real-time chat and AI support projects.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310141f'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='%23f2b84b'%3EAT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Adhwait Timalsina",
+  "jobTitle": "Junior Full Stack Developer",
+  "email": "mailto:adhwettimalsina@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Pokhara University" },
+  "knowsAbout": ["Python", "Django", "JavaScript", "Flutter", "Machine learning", "Software quality assurance"]
+}
+</script>
+<style>
+:root{
+  --bg:#10141f; --surface:#171c2b; --line:#2a3148;
+  --text:#e8eaf3; --muted:#98a0b8; --accent:#f2b84b; --key:#7fb4ff; --ok:#6fd08c;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Figtree",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:5.5rem 0}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:2rem}
+p{max-width:62ch}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#1a1405;padding:.6rem 1rem;z-index:10;font-weight:600}
+.skip:focus{left:1rem;top:1rem}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(16,20,31,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:.9rem 0}
+.logo{font:800 1.25rem var(--display);text-decoration:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;padding:0}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:500;padding-bottom:.25rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav ul a:hover{color:var(--text)}
+nav ul a.active{color:var(--text);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{padding:6rem 0 5rem}
+.status{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.4rem 1rem;font-size:.92rem;color:var(--muted);margin-bottom:1.6rem}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(111,208,140,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 .6rem rgba(111,208,140,0)}100%{box-shadow:0 0 0 0 rgba(111,208,140,0)}}
+.hero h1{font-size:clamp(2.8rem,8vw,5.5rem);font-weight:800}
+.hero .role{color:var(--accent);font:700 1.3rem var(--display);margin:1rem 0 1.2rem}
+.hero p{color:var(--muted);margin-bottom:2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:8px;font:600 1.0625rem var(--body);color:var(--text);text-decoration:none;background:transparent;border:1px solid var(--line);cursor:pointer;transition:border-color .2s,background .2s}
+.btn.primary{background:var(--accent);color:#1a1405;border-color:var(--accent)}
+.btn:hover{border-color:var(--accent)}
+.focus{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2.2rem;list-style:none;padding:0}
+.focus li{font-size:.9rem;color:var(--key);border:1px solid var(--line);border-radius:6px;padding:.2rem .65rem}
+
+/* cards */
+.box{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:1.3rem}
+.box h3{font-size:1.1rem;margin-bottom:.8rem;color:var(--accent)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.box ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.box li{border:1px solid var(--line);border-radius:6px;padding:.2rem .6rem;font-size:.95rem}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.about p+p{margin-top:1rem}
+.about p{color:var(--muted)}
+.edu{margin-top:1.6rem}
+.edu strong{display:block;font:700 1.1rem var(--display);margin-bottom:.2rem}
+.edu span{color:var(--muted);font-size:.98rem}
+
+/* approach */
+.approach{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.approach .box p{color:var(--muted);font-size:1rem}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:1.2rem}
+.project{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:1.8rem;display:flex;flex-direction:column;gap:.8rem;transition:border-color .2s,transform .2s}
+.project:hover{border-color:var(--accent);transform:translateY(-3px)}
+.num{font:700 .9rem var(--display);color:var(--accent);letter-spacing:.08em}
+.project h3{font-size:1.4rem}
+.project p{color:var(--muted);font-size:1rem}
+.project ul{list-style:none;padding:0;color:var(--muted);font-size:.98rem;display:grid;gap:.35rem}
+.project ul li::before{content:"→ ";color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem .8rem;margin-top:auto;padding-top:.4rem}
+.tags span{font-size:.85rem;color:var(--key)}
+
+/* contact */
+.contact{border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin-bottom:1.5rem}
+.loc{margin-top:1.4rem;margin-bottom:0!important;font-size:.95rem}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* back to top */
+.top{position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,border-color .2s}
+.top.show{opacity:1;pointer-events:auto}
+.top:hover{border-color:var(--accent)}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .dot{animation:none}
+  .project:hover{transform:none}
+}
+@media (max-width:760px){
+  .about{grid-template-columns:1fr}
+  nav ul{gap:.9rem;font-size:.95rem}
+  section{padding:4rem 0}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem}
+  nav ul li:first-child{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">Adhwait Timalsina</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to junior roles and internships · Kathmandu, Nepal</p>
+        <h1>Adhwait Timalsina</h1>
+        <p class="role">Junior Full Stack Developer</p>
+        <p>I build web applications from the database to the browser. I work mostly in Python and Django, add JavaScript on the front end, and try machine learning when a project calls for it.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+        <ul class="focus" aria-label="Main technologies">
+          <li>Python</li><li>Django</li><li>JavaScript</li><li>Flutter</li><li>SQL</li><li>QA testing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+      </div>
+      <div>
+        <p>I’m a Computer Engineering student at Pokhara University, based in Kathmandu. I learn by building: my projects are full applications with accounts, databases, forms and real workflows, not just tutorials. I’ve also studied software quality assurance, so I think about how to test and break a feature while I build it.</p>
+        <p>I usually work in small teams under instructor guidance, so I’m used to splitting tasks, reviewing each other’s code and explaining my decisions. I’m looking for a junior full stack role where I can keep learning on real products.</p>
+        <div class="box edu">
+          <strong>Bachelor’s in Computer Engineering</strong>
+          <span>Pokhara University, Nepal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="reveal">
+    <div class="wrap">
+      <h2>How I work</h2>
+      <div class="approach">
+        <div class="box"><h3>Build end to end</h3><p>I take a feature from the database model to the page the user sees, including accounts, forms and permissions.</p></div>
+        <div class="box"><h3>Test as I build</h3><p>My QA training means I write test cases and look for edge cases while I code, not after it ships.</p></div>
+        <div class="box"><h3>Work well in a team</h3><p>I split tasks, review code with teammates and explain my decisions clearly to instructors and peers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="box"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li><li>Bootstrap</li><li>Flutter</li><li>Dart</li></ul></div>
+        <div class="box"><h3>Backend</h3><ul><li>Python</li><li>Django</li><li>REST APIs</li><li>Authentication</li><li>Role-based access</li><li>File uploads</li></ul></div>
+        <div class="box"><h3>Databases</h3><ul><li>SQL</li><li>SQLite</li><li>MySQL</li><li>PostgreSQL</li><li>ER modelling</li></ul></div>
+        <div class="box"><h3>Machine learning</h3><ul><li>Keras</li><li>TensorFlow</li><li>scikit-learn</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Model evaluation</li></ul></div>
+        <div class="box"><h3>Quality assurance</h3><ul><li>Manual testing</li><li>Test case design</li><li>Test planning</li><li>Bug reporting</li><li>Black-box testing</li><li>White-box testing</li><li>Regression testing</li><li>Unit testing</li></ul></div>
+        <div class="box"><h3>Tools &amp; practice</h3><ul><li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter / Colab</li><li>UML diagrams</li><li>Debugging</li><li>Teamwork</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+
+        <article class="project">
+          <span class="num">01</span>
+          <h3>E-commerce Platform</h3>
+          <p>An online store where customers browse products, manage a cart and place orders, while admins manage the catalogue and fulfilment.</p>
+          <ul>
+            <li>Product catalogue with categories and search</li>
+            <li>Cart, checkout and order history</li>
+            <li>User accounts and admin dashboard</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Django</span><span>SQL</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project">
+          <span class="num">02</span>
+          <h3>Real Estate / Room Rental Platform</h3>
+          <p>Roomkhoja is a room rental and booking platform with separate roles for tenants and landlords, built as an academic project in Django.</p>
+          <ul>
+            <li>Landlords list rooms with multiple photos</li>
+            <li>Booking request and approval flow</li>
+            <li>Payments attached to bookings</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Django</span><span>SQLite</span><span>HTML/CSS</span></div>
+        </article>
+
+        <article class="project">
+          <span class="num">03</span>
+          <h3>Real-Time Chat Application</h3>
+          <p>A messaging app where users talk instantly without refreshing the page, with one-to-one and group conversations.</p>
+          <ul>
+            <li>Live messaging over WebSockets</li>
+            <li>Private chats and group rooms</li>
+            <li>Authenticated users and saved message history</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Django Channels</span><span>WebSockets</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project">
+          <span class="num">04</span>
+          <h3>AI Customer Support Platform</h3>
+          <p>A support system where an AI assistant answers common customer questions and hands harder ones to a human agent.</p>
+          <ul>
+            <li>AI-powered replies to customer queries</li>
+            <li>Support tickets and agent dashboard</li>
+            <li>Escalation from bot to human</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Django</span><span>AI / NLP</span><span>JavaScript</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <div class="wrap">
+      <h2>Let’s talk</h2>
+      <p>I’m open to junior full stack roles and internships. You can reach me by email or phone.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:adhwettimalsina@gmail.com">adhwettimalsina@gmail.com</a>
+        <button class="btn" type="button" id="copy" aria-live="polite">Copy email</button>
+        <a class="btn" href="tel:+9779741667441">+977 9741667441</a>
+      </div>
+      <p class="loc">Based in Kathmandu, Nepal · Available for remote or on-site junior roles</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Adhwait Timalsina</span>
+  </div>
+</footer>
+
+<button class="top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* scroll reveal */
+const items = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  items.forEach((el) => io.observe(el));
+
+  /* highlight current section in nav */
+  const links = document.querySelectorAll("nav ul a");
+  const map = {};
+  links.forEach((a) => { map[a.getAttribute("href").slice(1)] = a; });
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting && map[e.target.id]) {
+        links.forEach((l) => l.classList.remove("active"));
+        map[e.target.id].classList.add("active");
+      }
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  Object.keys(map).forEach((id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+} else {
+  items.forEach((el) => el.classList.add("in"));
+}
+
+/* copy email */
+const copyBtn = document.getElementById("copy");
+copyBtn.addEventListener("click", async () => {
+  const email = "adhwettimalsina@gmail.com";
+  try {
+    await navigator.clipboard.writeText(email);
+    copyBtn.textContent = "Copied!";
+  } catch (err) {
+    copyBtn.textContent = email;
+  }
+  setTimeout(() => { copyBtn.textContent = "Copy email"; }, 2000);
+});
+
+/* back to top */
+const toTop = document.getElementById("toTop");
+window.addEventListener("scroll", () => {
+  toTop.classList.toggle("show", window.scrollY > 600);
+}, { passive: true });
+toTop.addEventListener("click", () => window.scrollTo({ top: 0 }));
+</script>
+</body>
+</html>
